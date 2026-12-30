@@ -1,4 +1,4 @@
-/* Arrivio Legal Centre — 16 November 2026 | Self-hosted, no external dependencies */
+/* Arrivio Legal Centre — 30 December 2026 | Self-hosted, no external dependencies */
 :root {
   color-scheme: light;
   --navy: #0b1530;
@@ -192,3 +192,6 @@ img, svg {max-width:100%}
 /* Official Arrivio app logo extracted from the app assets; no substitute logos. */
 .brand img.official-logo {border-radius:18px; box-shadow:0 6px 18px rgba(11,21,48,.11)}
 @media(max-width:700px) {.brand img.official-logo {border-radius:15px}}
+
+/* Keyboard-accessible scrolling for the data table, with no change to default appearance. */
+.data-table-wrap:focus-visible {outline:3px solid #18b9de; outline-offset:4px}
